@@ -1,32 +1,24 @@
 # Personal Portfolio
 
-My personal portfolio website showcasing my skills, projects, education, and certifications.
+My personal portfolio website showcasing my projects, technical skills, education, and certifications.
 
-### Built With
+🌐 **Live Website:** https://portfolio-i178rs9ft-dinithi-chathumini.vercel.app/
+
+## Tech Stack
 
 * Next.js
 * React
 * TypeScript
 * Tailwind CSS
 
-### Projects
+## Projects
 
-* FixZone – Smart Vehicle Service Management Platform
-* Smart Cube
-* Learning Management System
+* **FixZone** – Smart Vehicle Service Management Platform
+* **Smart Cube** – IoT Project
+* **Learning Management System**
 
-### Getting Started
-
-```bash
-npm install
-npm run dev
-```
-
-Open `http://localhost:3000` to view the portfolio.
-
-### Author
+## Author
 
 **H.M. Dinithi Chathumini**
 
-[GitHub](https://github.com/hmdchathumini)
-
+* GitHub: https://github.com/hmdchathumini
