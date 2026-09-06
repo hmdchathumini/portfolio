@@ -11,12 +11,6 @@ My personal portfolio website showcasing my projects, technical skills, educatio
 * TypeScript
 * Tailwind CSS
 
-## Projects
-
-* **FixZone** – Smart Vehicle Service Management Platform
-* **Smart Cube** – IoT Project
-* **Learning Management System**
-
 ## Author
 
 **H.M. Dinithi Chathumini**
