@@ -9,6 +9,9 @@
 
 html {
   scroll-behavior: smooth;
+  /* Offset for sticky navbar when jumping to anchors */
+  scroll-padding-top: 3.5rem;
+  overflow-x: hidden;
 }
 
 :where(a, button) {

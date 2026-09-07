@@ -58,7 +58,7 @@ export function Contact() {
         />
 
         {/* CTA banner */}
-        <div className="mb-8 rounded-2xl border border-indigo-200/50 bg-gradient-to-r from-indigo-500/8 via-fuchsia-500/6 to-sky-500/8 px-6 py-5 dark:border-indigo-500/20">
+        <div className="mb-8 rounded-2xl border border-indigo-200/50 bg-gradient-to-r from-indigo-500/8 via-fuchsia-500/6 to-sky-500/8 px-4 py-4 sm:px-6 sm:py-5 dark:border-indigo-500/20">
           <p className="text-sm font-medium text-zinc-700 dark:text-zinc-300">
             👋 I&apos;m actively looking for Software Engineering internship opportunities. Whether you have a role, a project, or just want to connect — I&apos;d love to hear from you.
           </p>
@@ -80,7 +80,7 @@ export function Contact() {
               <a
                 href={c.href}
                 {...(c.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-                className="mt-1.5 inline-flex items-center gap-1 break-all text-sm font-medium text-zinc-900 transition-colors hover:text-indigo-600 dark:text-zinc-50 dark:hover:text-indigo-400"
+                className="mt-1.5 block break-all text-sm font-medium text-zinc-900 transition-colors hover:text-indigo-600 dark:text-zinc-50 dark:hover:text-indigo-400"
               >
                 {c.display}
                 {c.external && <span aria-hidden className="text-xs">↗</span>}
