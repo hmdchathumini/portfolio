@@ -52,7 +52,7 @@ export function Hero() {
             </p>
 
             {/* Name — gradient + stagger */}
-            <h1 className="animate-fade-up animate-delay-300 mt-2 text-4xl font-extrabold leading-tight tracking-tight whitespace-nowrap sm:text-5xl md:text-5xl">
+            <h1 className="animate-fade-up animate-delay-300 mt-2 text-[2.25rem] font-extrabold leading-tight tracking-tight sm:text-5xl md:text-5xl">
               <span className="text-gradient uppercase">{site.name}</span>
             </h1>
 
