@@ -39,11 +39,11 @@ export function Navbar() {
         <Container>
           <div className="flex h-14 items-center justify-between gap-2">
 
-            {/* Brand — truncate if very narrow */}
+            {/* Brand */}
             <a
               href="#top"
               onClick={() => setOpen(false)}
-              className="min-w-0 truncate text-sm font-semibold tracking-tight text-zinc-900 transition-colors hover:text-zinc-600 dark:text-zinc-50 dark:hover:text-zinc-300"
+              className="shrink-0 text-sm font-semibold tracking-tight text-zinc-900 transition-colors hover:text-zinc-600 dark:text-zinc-50 dark:hover:text-zinc-300 xs:text-base"
             >
               {site.name}
             </a>
