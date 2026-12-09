@@ -2,7 +2,7 @@
 
 My personal portfolio website showcasing my projects, technical skills, education, and certifications.
 
-🌐 **Live Website:** https://portfolio-i178rs9ft-dinithi-chathumini.vercel.app/
+🌐 **Live Website:** https://portfolio-six-gilt-28.vercel.app/
 
 ## Tech Stack
 
