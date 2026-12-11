@@ -71,6 +71,31 @@ export const site = {
   },
   projects: [
     {
+      title: "SwiftDrop",
+      subtitle: "Delivering trust, every mile. · Event-Driven Microservices Platform",
+      description:
+        "Full-stack parcel delivery and courier management system built on a microservices architecture (Spring Cloud Gateway, RabbitMQ event bus, Redis rate limiting, database-per-service PostgreSQL 16, React 18 frontend). Supports four roles — Customer, Merchant, Courier, and Admin — covering parcel booking, dynamic pricing, courier dispatch, live tracking, and notifications. My role: Backend Developer & Notification Service Owner. Engineered the event-driven Notification Service (Java 21 / Spring Boot 3.4) consuming RabbitMQ dispatch events with two-layer idempotency, milestone filtering, HTML email delivery via Spring Mail, Flyway-managed audit schema, stateless JWT security, and full JUnit 5 / Mockito test coverage.",
+      techStack: [
+        "Java 21",
+        "Spring Boot",
+        "RabbitMQ",
+        "PostgreSQL",
+        "Flyway",
+        "Spring Security",
+        "JWT",
+        "Docker",
+        "React",
+        "TypeScript",
+        "Spring Cloud Gateway",
+        "Redis",
+        "JUnit 5",
+        "GitHub Actions",
+      ],
+      githubUrl: "https://github.com/swiftdrop-ead-team/swiftdrop-courier-management",
+      featured: true,
+      type: "Microservices Platform",
+    },
+    {
       title: "FixZone",
       subtitle: "Smart Vehicle Service Management Platform",
       description:

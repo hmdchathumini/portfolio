@@ -5,6 +5,8 @@ const typeColors: Record<string, string> = {
     "bg-orange-50 text-orange-600 dark:bg-orange-500/10 dark:text-orange-400",
   "Web Application":
     "bg-sky-50 text-sky-600 dark:bg-sky-500/10 dark:text-sky-400",
+  "Microservices Platform":
+    "bg-violet-50 text-violet-600 dark:bg-violet-500/10 dark:text-violet-400",
 };
 
 export function ProjectCard({
