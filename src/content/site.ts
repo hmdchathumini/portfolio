@@ -95,7 +95,7 @@ export const site = {
       subtitle: "Web-Based Educational Platform",
       description:
         "A web-based learning management system designed to support learning activities and provide a structured platform for managing educational content and interactions.",
-      techStack: ["Java", "Spring Boot", "MySQL"],
+      techStack: ["React.js", "Node.js", "Express.js", "MongoDB", "Socket.io", "JWT"],
       githubUrl: "https://github.com/NovaXHacklite",
       featured: false,
       type: "Web Application",
